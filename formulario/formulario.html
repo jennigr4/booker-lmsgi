@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booker - Registro de usuario</title>
+</head>
+<body>
+    <header>
+        <h1>Booker</h1>
+        <p>Recurso para descubrir, organizar y consultar libros</p>
+    </header>
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="../galeria/galeria.html">Galería</a></li>
+            <li><a href="../formulario/formulario.html">Formulario</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>Registro de usuario</h2>
+        <p>Crea tu cuenta de Booker para guardar tus libros y recibir recomendaciones personalizadas.</p>
+        <form method="post">
+            <fieldset>
+                <legend>Datos personales</legend>
+                <div>
+                    <p>
+                        <label for="nombre">Nombre :</label><br>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Nombre"><br>
+                    </p>
+                </div>
+                <div>
+                    <p>
+                        <label for="apellido">Apellido :</label><br>
+                        <input type="text" id="apellido" name="apellido" required placeholder="Apellido"><br>
+                    </p>
+                </div>
+                <div>
+                    <p>
+                        <label for="email">Email :</label><br>
+                        <input type="email" id="email" name="email" required placeholder="usuario@ejemplo.com">
+                    </p>
+                </div>
+                <div>
+                    <p>
+                        <label for="telefono">Teléfono </label><br>
+                        <input type="tel" id="telefono" name="telefono" required pattern="^\+34 [0-9]{3} [0-9]{3} [0-9]{3}$" placeholder="+34 666 777 888">
+                        <br><small>Formato: +34 666 777 888</small>
+                    </p>
+                </div>
+                <div>
+                    <p>
+                        <label for="fecha">Fecha nacimiento </label><br>
+                        <input type="date" id="fecha" name="fecha" required min="1900-01-01" max="2008-11-21">
+                    </p>
+                </div>
+                <div>
+                    <p>
+                        <label for="contrasena">Contraseña (obligatorio)</label><br>
+                        <input type="password" id="contrasena" name="contrasena" required minlength="8">
+                    </p>
+                </div>
+            </fieldset>
+            <p>
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpiar</button>
+            </p>
+        </form>
+    </main>
+    <footer>
+        <p>© 2024 Booker. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
