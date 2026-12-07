@@ -4,7 +4,6 @@
 
 | Imagen | Fuente | Licencia | URL crédito |
 
-| :--- | :--- | :--- | :--- |
 
 | 1984-480w.jpg | Editorial Debolsillo | Uso educativo (Fair use) | https://www.debolsillo.com |
 
