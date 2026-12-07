@@ -13,7 +13,6 @@ Booker es un proyecto para gestionar y organizar la información de un catálogo
 =======
 ## 🌐 Web publicada
 Puedes visitar el proyecto en vivo en GitHub Pages aquí: [Booker en GitHub Pages](https://jennigr4.github.io/booker-lmsgi/)
->>>>>>> 3ddf06f4cd4462f2d7d642051a488ca203f38f2b
 
 
 
