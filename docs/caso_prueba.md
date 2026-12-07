@@ -5,10 +5,8 @@
 \## 1. Tabla de requisitos y atributos HTML
 
 
-
 | Requisito | Atributo HTML5 utilizado | Validación cliente (navegador) | Validación servidor (conceptual) | Caso de prueba asociado |
 
-| :--- | :--- | :--- | :--- | :--- |
 
 | \*\*Nombre y apellidos obligatorios\*\* | `type="text" required` | El navegador rechaza si el campo está vacío. | `NOT NULL` en la base de datos. | Caso 1 |
 
@@ -21,12 +19,6 @@
 | \*\*Contraseña mínimo 8 caracteres\*\* | `type="password" required minlength="8"` | Rechaza si tiene menos de 8 caracteres. | Comprobación de longitud en el servidor. | Caso 5 |
 
 
-
-
-\---
-
-
-
 \## 2. Ejecución de casos de prueba
 
 
@@ -37,7 +29,6 @@ Aquí documento las pruebas realizadas en el navegador, comprobando que el formu
 
 | # | Tipo | Nombre | Email | Teléfono | Fecha Nac. | Contraseña | Resultado Esperado | Resultado Obtenido |
 
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 
 | \*\*1\*\* | Válido | Laura | `laura@booker.com` | `+34 666 777 888` | `1995-05-10` | `Password123` |  Acepta y permite enviar. |  (Captura `caso1\_valido.png`) |
 
@@ -52,7 +43,6 @@ Aquí documento las pruebas realizadas en el navegador, comprobando que el formu
 
 
 
-\---
 
 \*\*Nota sobre la validación de servidor:\*\* Como el proyecto Booker es actualmente un sitio estático sin backend (PHP/Node.js), la validación de servidor queda documentada a nivel teórico. En un entorno real, el servidor recibiría los datos del `method="post"` y volvería a comprobar las reglas (que el email no exista ya, que el teléfono cumpla el patrón, etc.) antes de guardar nada en la base de datos.
 \*\*También me  ha dado algún que otro error y lo he incluido en las capturas de evidencias antes de corregirlo
