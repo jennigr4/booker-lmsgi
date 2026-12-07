@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guía para principiantes en el uso de Booker.">
+    <title>Booker — Primeros pasos</title>
+</head>
+<body>
+    <header>
+        <h1>Booker</h1>
+        <p>Recursos para descubrir, organizar y consultar libros</p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="primeros_pasos.html">Primeros pasos</a></li>
+            <li><a href="catalogo.html">Catálogo de libros</a></li>
+            <li><a href="autores.html">Catálogo de autores</a></li>
+            <li><a href="generos.html">Catálogo de géneros</a></li>
+            <li><a href="libro.html">Ficha de libro</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h2>Guía para principiantes</h2>
+    <p>
+        Todo aquello que necesitas conocer para empezar a usar Booker y
+        organizar tu catálogo de libros.
+    </p>
+
+    <h2>Introducción al catálogo</h2>
+
+    <p>
+        Booker es un sistema para gestionar y organizar la información de un
+        catálogo de libros. Cada libro se registra con una serie de datos
+        (título, autor, género, año, idioma, ISBN, sinopsis...) que después
+        pueden representarse en distintos formatos: HTML, XML, JSON, CSV y
+        Markdown. El objetivo es que la información se mantenga aunque cambie
+        la forma en que se muestra.
+    </p>
+
+    <p>
+        En Booker, cada libro es una entidad independiente que se relaciona con
+        un autor y con un género. Un autor puede haber escrito varios libros, y
+        un género puede contener muchos libros. Esta estructura permite
+        clasificar el catálogo y facilitar la búsqueda por filtros.
+    </p>
+
+    <p>
+        El proyecto está pensado para que cualquier lector pueda consultar el
+        catálogo, ver la ficha detallada de un libro y filtrar por idioma,
+        género, autor o año de publicación.
+    </p>
+
+    <h2>Conceptos clave</h2>
+
+    <p>
+        A continuación, se presentan algunos conceptos clave que todo usuario de
+        Booker debería conocer:
+    </p>
+
+    <ul>
+        <li>
+            <strong>Libro:</strong> obra escrita que se registra en el catálogo.
+            Cada libro tiene un título, un autor, un género, un año de
+            publicación, un idioma y un ISBN que lo identifican.
+        </li>
+        <li>
+            <strong>Autor:</strong> persona que ha escrito el libro. En Booker
+            se guarda su nombre y su país de origen. Un mismo autor puede tener
+            varios libros registrados en el catálogo.
+        </li>
+        <li>
+            <strong>Género:</strong> categoría que permite clasificar el libro
+            (novela, poesía, ensayo, distopía, realismo mágico...). Cada género
+            tiene un nombre y una descripción que lo caracteriza.
+        </li>
+        <li>
+            <strong>Catálogo:</strong> conjunto organizado de todos los libros
+            registrados en el proyecto. Es la vista principal desde la que se
+            consultan y filtran los libros.
+        </li>
+        <li>
+            <strong>Registro:</strong> conjunto de datos que representa un libro
+            dentro del catálogo. Incluye todos los campos definidos: título,
+            ISBN, autor, género, año, idioma, sinopsis, etc.
+        </li>
+        <li>
+            <strong>Ficha:</strong> página que muestra toda la información
+            detallada de un libro concreto. Se accede a ella desde el catálogo
+            haciendo clic en el título del libro.
+        </li>
+        <li>
+            <strong>ISBN:</strong> código único que identifica cada libro. Está
+            formado por 13 dígitos y permite distinguir una edición concreta de
+            un libro de cualquier otra.
+        </li>
+        <li>
+            <strong>Sinopsis:</strong> resumen breve del argumento o contenido
+            del libro. Sirve para que el lector se haga una idea de qué trata
+            antes de decidir si lo lee.
+        </li>
+        <li>
+            <strong>Atributo:</strong> propiedad adicional asociada a una
+            entidad. Por ejemplo, el idioma o el año son atributos del libro.
+        </li>
+        <li>
+            <strong>Elemento:</strong> unidad que estructura un documento. En
+            XML, por ejemplo, cada etiqueta como <code>&lt;titulo&gt;</code> es
+            un elemento.
+        </li>
+        <li>
+            <strong>Formato:</strong> manera de representar la información. En
+            Booker se usan cinco: HTML (páginas web), XML (jerarquía), JSON
+            (datos estructurados), CSV (tablas) y Markdown (documentación).
+        </li>
+        <li>
+            <strong>Validación:</strong> comprobación de que un documento cumple
+            las reglas de su formato. Un XML puede estar bien formado pero no
+            ser válido si no tiene un DTD o XSD que lo defina.
+        </li>
+    </ul>
+
+    <h2>¿Cómo empezar?</h2>
+    <ul>
+        <li>Explora el <a href="catalogo.html">catálogo de libros</a>.</li>
+        <li>Consulta la <a href="autores.html">lista de autores</a>.</li>
+        <li>Filtra por <a href="generos.html">género</a>.</li>
+        <li>Entra en la <a href="libro.html">ficha de un libro</a> para ver sus detalles.</li>
+    </ul>
+
+    <p>Esta seria una imagen representativa de cómo se vería el proyecto booker</p>
+        <img src="img/booker.png" alt="Esquema de filtrado del catálogo por género">
+
+    <p><a href="index.html">← Volver a la página principal</a></p>
+    </main>
+    <footer>
+        <p>© Proyecto Booker. 2026. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
