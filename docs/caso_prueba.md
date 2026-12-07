@@ -39,15 +39,15 @@ Aquí documento las pruebas realizadas en el navegador, comprobando que el formu
 
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 
-| \*\*1\*\* | Válido | Laura | `laura@booker.com` | `+34 666 777 888` | `1995-05-10` | `Password123` | ✅ Acepta y permite enviar. | ✅ (Captura `caso1\_valido.png`) |
+| \*\*1\*\* | Válido | Laura | `laura@booker.com` | `+34 666 777 888` | `1995-05-10` | `Password123` |  Acepta y permite enviar. |  (Captura `caso1\_valido.png`) |
 
-| \*\*2\*\* | Inválido | (Vacío) | `laura@booker.com` | `+34 666 777 888` | `1995-05-10` | `Password123` | ❌ Rechaza. El navegador muestra "Rellena este campo". | ❌ (Captura `caso2\_nombre\_vacio.png`) |
+| \*\*2\*\* | Inválido | (Vacío) | `laura@booker.com` | `+34 666 777 888` | `1995-05-10` | `Password123` |  Rechaza. El navegador muestra "Rellena este campo". |  (Captura `caso2\_nombre\_vacio.png`) |
 
-| \*\*3\*\* | Inválido | Laura | `laura@booker.com` | `abc123` | `1995-05-10` | `Password123` | ❌ Rechaza. Muestra error de formato de teléfono. | ❌ (Captura `caso3\_tel\_error.png`) |
+| \*\*3\*\* | Inválido | Laura | `laura@booker.com` | `abc123` | `1995-05-10` | `Password123` |  Rechaza. Muestra error de formato de teléfono. |  (Captura `caso3\_tel\_error.png`) |
 
-| \*\*4\*\* | Inválido | Laura | `laura@booker.com` | `+34 666 777 888` | `2026-12-01` | `Password123` | ❌ Rechaza. Muestra error de fecha (supera el `max`). | ❌ (Captura `caso4\_fecha\_futura.png`) |
+| \*\*4\*\* | Inválido | Laura | `laura@booker.com` | `+34 666 777 888` | `2026-12-01` | `Password123` |  Rechaza. Muestra error de fecha (supera el `max`). |  (Captura `caso4\_fecha\_futura.png`) |
 
-| \*\*5\*\* | Inválido | Laura | `laura@booker.com` | `+34 666 777 888` | `1995-05-10` | `123` | ❌ Rechaza. Error de longitud mínima en la contraseña. | ❌ (Captura `caso5\_pass\_corta.png`) |
+| \*\*5\*\* | Inválido | Laura | `laura@booker.com` | `+34 666 777 888` | `1995-05-10` | `123` |  Rechaza. Error de longitud mínima en la contraseña. |  (Captura `caso5\_pass\_corta.png`) |
 
 
 
