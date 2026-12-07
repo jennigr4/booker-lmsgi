@@ -63,7 +63,8 @@ La IA me ha enseñado conceptos clave, como que el menú de navegación `<nav>` 
 Si mi catálogo de libros creciera mucho, tendría que cambiar los archivos HTML estáticos por una base de datos real y añadir sentencias sql. Además, necesitaría implementar un sistema de búsqueda y filtros mucho más potente en el servidor, y añadir paginación en la página del catálogo para no mostrar todos los libros de golpe y saturar al usuario.
 
 
-
+## 🌐 Web publicada
+Puedes visitar el proyecto en vivo en GitHub Pages aquí: [Booker en GitHub Pages](https://jennigr4.github.io/booker-lmsgi/)
 
 
 
