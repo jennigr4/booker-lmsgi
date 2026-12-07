@@ -5,8 +5,6 @@
 He elegido el catálogo de libros para facilitar al lector su decisión a la hora de empezar a leer un nuevo libro. Puede filtrar por idioma + género, autor + año, y así clasificar mejor la información. Y también para poder comprobar que los datos de un libro se mantienen aunque cambie el formato en que se representan.
 
 
-<<<<<<< HEAD
-
 \# Descripción
 
 Booker es un proyecto para gestionar y organizar la información de un catálogo de libros. Permite representar los libros usando diferentes formatos y lenguajes de marcas.
